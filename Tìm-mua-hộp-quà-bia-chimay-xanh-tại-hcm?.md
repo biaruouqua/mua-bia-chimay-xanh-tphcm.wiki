@@ -10,7 +10,7 @@ Email:   biaruouqua@gmail.com
 
 Link:    [Xem sản phẩm](https://www.biaruouqua.com/2019/02/bia-chimay-xanh-330-ml.html)
 
-![](https://1.bp.blogspot.com/-s6-h_myG-Yc/Xo_BXW0QBBI/AAAAAAAAB-c/zWCrbhtlQmAwjfNTuqQn01d3RsPFi76LACLcBGAsYHQ/s400/hop-qua-bia-chimay-xanh-4-chai2.jpg)
+![hop-qua-4-bia-chimay-xanh-nhap-khau-bi1](https://1.bp.blogspot.com/-s6-h_myG-Yc/Xo_BXW0QBBI/AAAAAAAAB-c/zWCrbhtlQmAwjfNTuqQn01d3RsPFi76LACLcBGAsYHQ/s400/hop-qua-bia-chimay-xanh-4-chai2.jpg)
 
 Tên sản phẩm : Bia Chimay Xanh Chai 330 ml/ 9 %
 
@@ -35,6 +35,8 @@ Bia chimay xanh là loại bia được ủ trong phòng tối, có tên thườ
 - Chimay Xanh là loại bia duy nhất có in năm sản xuất trên nhãn chính của mỗi chai bia
 
 - Nhiệt độ lý tưởng để thưởng thức bia Chimay Xanh là từ 10 _ 12 độ C. Tuyệt hảo nhất là dùng với Thịt nướng hoặc Phomat, ngoài ra nó cũng thích hợp sử dụng với nhiều loại đồ ăn khác.
+
+![hop-qua-4-bia-chimay-xanh-nhap-khau-bi1](https://1.bp.blogspot.com/-HTi5DAP73Tg/Xo_GWsJvlgI/AAAAAAAAB_s/fyIkZg-4qWkd-6Btdu9A3ntG_U32EdtlACLcBGAsYHQ/s1600/hop-qua-bia-chimay-xanh-3-chai1.jpg)
 
 Địa chỉ bia Chimay Xanh	[https://bit.ly/2xdtwNA](https://bit.ly/2xdtwNA)
 Hộp quà Chimay 4 chai	[https://bit.ly/3cdSafx](https://bit.ly/3cdSafx)
