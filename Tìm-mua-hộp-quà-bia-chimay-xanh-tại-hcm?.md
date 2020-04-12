@@ -4,7 +4,7 @@ Bia rượu nhập khẩu, đồ chơi trẻ em
 
 Address: Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
 
-Phone: 
+Phone: **0982.184.670**
 
 Email:   biaruouqua@gmail.com
 
@@ -34,4 +34,32 @@ Bia chimay xanh là loại bia được ủ trong phòng tối, có tên thườ
 
 - Chimay Xanh là loại bia duy nhất có in năm sản xuất trên nhãn chính của mỗi chai bia
 
-- Nhiệt độ lý tưởng để thưởng thức bia Chimay Xanh là từ 10 _ 12 độ C. Tuyệt hảo nhất là dùng với Thịt nướng hoặc Phomat, ngoài ra nó cũng thích hợp sử dụng với nhiều loại đồ ăn khác
+- Nhiệt độ lý tưởng để thưởng thức bia Chimay Xanh là từ 10 _ 12 độ C. Tuyệt hảo nhất là dùng với Thịt nướng hoặc Phomat, ngoài ra nó cũng thích hợp sử dụng với nhiều loại đồ ăn khác.
+
+Địa chỉ bia Chimay Xanh	[https://bit.ly/2xdtwNA](https://bit.ly/2xdtwNA)
+Hộp quà Chimay 4 chai	[https://bit.ly/3cdSafx](https://bit.ly/3cdSafx)
+Bản đồ	[https://bit.ly/2RwguSd](https://bit.ly/2RwguSd)
+Hộp quà chimay xanh 3 chai	[https://bit.ly/2Xu8fK2](https://bit.ly/2Xu8fK2)
+Nguồn gốc, xuất sứ bia Chimay	[https://bit.ly/2xdtwNA](https://bit.ly/2xdtwNA)
+Sản phẩm bia Bỉ	[https://bit.ly/34uHTcd](https://bit.ly/34uHTcd)
+Giá bia Chimay mới nhất	[https://bit.ly/2UYRN2H](https://bit.ly/2UYRN2H)
+Bạn đã uống bia Chimay chưa?	[https://bit.ly/3c7Oig5](https://bit.ly/3c7Oig5)
+Nên mua bia Chimay	[https://bit.ly/2JYAQPE](https://bit.ly/2JYAQPE)
+
+Tìm kiếm thông tin biaruouqua trên MXH
+Blogspot	https://bit.ly/2VhKemM
+Tumblr	https://bit.ly/2UXgzQO
+WordPress	https://wp.me/pa2Vil-1n
+Youtube	https://bit.ly/2y4BXdZ
+Evernote	https://bit.ly/2ybnTiL
+Medium	https://bit.ly/2V3uANb
+Pinterest	https://bit.ly/2JUWMv5
+Instapaper	https://bit.ly/2JVbYs9
+Diigo	https://bit.ly/2x9ZHgR
+Github	https://bit.ly/3aZccu8
+Issuu	https://bit.ly/2UY5LBY
+twitter	https://bit.ly/2ViKtOx
+weebly	https://bit.ly/2XsfF0g
+Quora	https://bit.ly/2xkLFZL
+Scoopit	https://bit.ly/3c7R7hb
+Reddit	https://bit.ly/3a2kRL7
