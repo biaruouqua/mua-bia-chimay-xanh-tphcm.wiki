@@ -1,24 +1,43 @@
-		
-Bia Đức Eibauer Zwick’l Naturtrub Dunkel 6.7%	700.000đ	Xem sản phẩm
-		
-Bia Đức Eibauer Hefeweizen Hell 5.2%	650.000đ	Xem sản phẩm
-		
-Bia Kaiserdom Dark Lager 4.7%	1.050.000đ	Xem sản phẩm
-		
-Bia Đức Apostel Weissbier Hell	1.000.000đ	Xem sản phẩm
-		
-Bia Đức nặng Schorsch Weizen 13%	1.800.000đ	Xem sản phẩm
-		
-Bia Schorsch Weizen 13% chai sứ 2L	1.700.000đ	Xem sản phẩm
-		
-Bia Hofbräu Schwarze Weisse Bom 5l	900.000đ	Xem sản phẩm
-Tài nguyên		
-		
-Bán bia Đức nhập khẩu		https://sites.google.com/view/banbianhapkhauduc/trang-ch%E1%BB%A7
-Bạn đã uống bia Đức chưa?		https://docs.google.com/forms/d/1IDH3w8CRPHf2bNLKsJFU0sC09wRAHuWAkXgD9tifCG0/viewform?edit_requested=true
-Bia Đức nhập khẩu Đà Nẵng		https://docs.google.com/drawings/d/1oYgkKksdOCr64IuVQcVV-DDfeR7tKu3OqrqfCuFA2WA/edit?usp=sharing
-Bia Đức nhập khẩu giá rẻ		https://docs.google.com/document/d/1JdpjOvhQBhtPiGYtODh2ntSV5_rWdXirpbuOkl4a3Ao/edit?usp=sharing
-Bia Đức nhập khẩu tphcm		https://docs.google.com/presentation/d/1zlIptPn56wqXvm0uQtwjAivmuPTB_euvYkVPvxdgC_I/edit?usp=sharing
-Cam kết của biaruouqua.com về sản phẩm		https://jamboard.google.com/d/1iVR_AyCQ1rM64jdh6GovWV2wsab7n7-WKzuUh2FsCEQ/viewer
-Địa chỉ bán bia Đức nhập khẩu		https://drive.google.com/open?id=10tksrDdLumNEW2FwxkAhXFre3_RRUZOU&usp=sharing
-Giá bia Đức nhập khẩu ở hà nội		https://docs.google.com/spreadsheets/d/1MPS_-NBJmNvwA42SxnNkELu2DxBoYn8uQNRnJLO-YKc/edit?usp=sharing
+Name	Bia rượu nhập khẩu, đồ uống cao cấp, đồ chơi trẻ em, xe mô hình
+Address	Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
+Phone 	0982-184-670
+Email	biaruouqua@gmail.com
+Link	[https://www.biaruouqua.com/2019/10/bia-hofbrau-schwarze-weisse-bom-5l-bia-duc-nhap-khau.html](https://www.biaruouqua.com/2019/10/bia-hofbrau-schwarze-weisse-bom-5l-bia-duc-nhap-khau.html)
+
+![bia-hofbrau-original-51-bom-5-lit](https://1.bp.blogspot.com/--OMuLFlEk7U/Xo9l2HT4_5I/AAAAAAAAAOI/Lt2CHfGth_QrF5DIr5U6hUJbc_fOIyZQQCLcBGAsYHQ/s400/bia-hofbrau-original-51-bom-5-lit1.jpg)
+
+**Giới thiệu sản phẩm:**
+
+- Độ cồn bia: 5,1%
+- Nước sản xuất: Đức
+- Dung tích: 5L
+- Màu sắc bia: Vàng
+- Quy cách: Bom bia
+
+Xem sản phẩm [tại đây](https://www.biaruouqua.com/2019/10/bia-hofbrau-schwarze-weisse-bom-5l-bia-duc-nhap-khau.html)
+
+Bán bia Đức nhập khẩu	https://bit.ly/2VeVhOJ
+Bạn đã uống bia Đức chưa?	https://bit.ly/2KbVOe0
+Bia Đức nhập khẩu Đà Nẵng	https://bit.ly/2VCjL3B
+Bia Đức nhập khẩu giá rẻ	https://bit.ly/2ykvSKJ
+Bia Đức nhập khẩu tphcm	https://bit.ly/2RDiJDh
+Cam kết của biaruouqua.com về sản phẩm	https://bit.ly/2Kaun4n
+Địa chỉ bán bia Đức nhập khẩu	https://bit.ly/34FoW6M
+Giá bia Đức nhập khẩu ở hà nội	https://bit.ly/34Li47Z
+
+Blogspot	https://bit.ly/34H5BlF
+Tumblr	https://bit.ly/2VxwEMh
+WordPress	https://bit.ly/2VyphUN
+Youtube	https://bit.ly/2y4BXdZ
+Evernote	https://bit.ly/2RYSqYv
+Medium	https://bit.ly/3erli55
+Pinterest	https://bit.ly/2JUWMv5
+Linkedin	https://bit.ly/2VdTwBz
+Diigo	https://bit.ly/2RIWdZQ
+Github	https://bit.ly/3ervISi
+Zoho show	https://bit.ly/34LiVFJ
+twitter	https://bit.ly/2ViKtOx
+weebly	https://bit.ly/3agG5F2
+Livejournal	https://bit.ly/2VAiWIA
+Scoopit	https://bit.ly/3c7R7hb
+Reddit	https://bit.ly/3a2kRL7
