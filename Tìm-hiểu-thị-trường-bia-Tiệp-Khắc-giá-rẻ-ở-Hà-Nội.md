@@ -1,14 +1,12 @@
-Logo	Thông tin	
+Bia rượu nhập khẩu, đồ uống cao cấp, đồ chơi trẻ em, xe mô hình
 
-	Name	Bia rượu nhập khẩu, đồ uống cao cấp, đồ chơi trẻ em, xe mô hình
+Address	Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
 
-	Address	Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
+Phone 	0982-184-670
 
-	Phone 	0982-184-670
+Email	biaruouqua@gmail.com
 
-	Email	biaruouqua@gmail.com
-
-	Link	[https://www.biaruouqua.com/search/label/bia-tiep](https://www.biaruouqua.com/search/label/bia-tiep)
+Link	[https://www.biaruouqua.com/search/label/bia-tiep](https://www.biaruouqua.com/search/label/bia-tiep)
 
 ## Tìm hiểu thị trường Bia Tiệp Khắc nhập ngoại hấp dẫn tại Việt Nam
 
