@@ -1,9 +1,16 @@
 Logo	Thông tin	
+
 	Name	Bia rượu nhập khẩu, đồ uống cao cấp, đồ chơi trẻ em, xe mô hình
+
 	Address	Nguyễn Huy Tưởng, Quận Thanh Xuân, Hà Nội
+
 	Phone 	0982-184-670
+
 	Email	biaruouqua@gmail.com
+
 	Link	[https://www.biaruouqua.com/search/label/bia-tiep](https://www.biaruouqua.com/search/label/bia-tiep)
+
+## Tìm hiểu thị trường Bia Tiệp Khắc nhập ngoại hấp dẫn tại Việt Nam
 
 Đứng đầu trong danh sách những loại bia ngon nhất Tiệp Khắc, chắc chắn bạn không nên bỏ lỡ cơ hội được thử loại bia với hương vị có một không hai này ngay tại quốc gia Séc – nơi sản sinh ra nó.
 
@@ -27,7 +34,7 @@ Bia Tiệp Budweiser Budvar Original 5% bom 5L	1.500.000đ	[Xem sản phẩm](ht
 
 Bia Staropramen được sản xuất tại Praha bằng phương pháp nấu bia truyền thống của Cộng hòa Séc được nấu từ những hạt malt tốt nhất từ vùng Moravian phía đông Czech kết hợp với giống hoa houblon quý tộc Saaz từ vùng Zatec cho ra một loại bia tuyệt vời. Nó cũng được mệnh danh là vua của các loại bia tại Séc.
 
-Menu:
+### Menu:
 
 Quán bán bia tiệp nhập khẩu	https://bit.ly/2zkElhr
 
@@ -45,7 +52,7 @@ Cửa hàng bia Tiệp nhập ngoại	https://bit.ly/3eExvmV
 
 Giá bia tiệp nhập khẩu ở hà nội	https://bit.ly/2KlGLhQ
 
-Tìm kiếm chúng tôi trên MXH:
+### Tìm kiếm chúng tôi trên MXH:
 
 Blogspot	https://bit.ly/3bskrPv
 
